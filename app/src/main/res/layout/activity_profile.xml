@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Profile">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/top_corner_layout"
+        android:layout_width="match_parent"
+        android:layout_height="350dp"
+        android:background="@drawable/back"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/i1"
+            android:layout_width="180dp"
+            android:layout_height="173dp"
+            android:layout_marginTop="30dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:src="@drawable/profile" />
+
+        <TextView
+            android:id="@+id/t1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textColor="@color/black"
+            android:textSize="25dp"
+            android:paddingLeft="20dp"
+            android:paddingRight="20dp"
+            android:layout_marginLeft="100dp"
+            android:layout_marginRight="100dp"
+            app:layout_constraintTop_toBottomOf="@+id/i1"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/corner_layout"
+        android:layout_width="350dp"
+        android:layout_height="340dp"
+        android:layout_marginTop="-60dp"
+        android:background="@drawable/corner"
+        app:layout_constraintTop_toBottomOf="@id/top_corner_layout"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <TextView
+            android:id="@+id/e2"
+            android:layout_width="340dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="90dp"
+            android:padding="5dp"
+            android:background="@drawable/custom_edittext"
+            android:textColor="@color/black"
+            android:textSize="25dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <TextView
+            android:id="@+id/e3"
+            android:layout_width="340dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="70dp"
+            android:padding="5dp"
+            android:background="@drawable/custom_edittext"
+            android:inputType="textPassword"
+            android:textColor="@color/black"
+            android:textSize="25dp"
+            app:layout_constraintTop_toBottomOf="@+id/e2"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <Button
+        android:id="@+id/b1"
+        android:layout_width="350dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:background="#4FEA56"
+        android:onClick="edit"
+        android:text="Edit Profile"
+        android:textSize="30dp"
+        app:layout_constraintTop_toBottomOf="@id/corner_layout"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

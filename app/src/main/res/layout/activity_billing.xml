@@ -1,0 +1,56 @@
+<!-- activity_billing.xml -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ListView
+        android:id="@+id/billingListView"
+        android:layout_width="match_parent"
+        android:layout_height="380dp"
+        android:layout_marginTop="90dp"
+           />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="30dp"
+        android:textSize="35dp"
+        android:text="Your Bill"
+        android:textStyle="bold"
+        />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/billingListView"
+        android:text="Pay Your Bill At Counter"
+        android:layout_centerHorizontal="true"
+        android:textSize="25dp"/>
+
+    <TextView
+        android:id="@+id/totalBillTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+       android:layout_marginTop="600dp"
+        android:textStyle="bold"
+        android:text="Total Bill: $0.00"
+        android:textSize="25sp"
+        android:padding="8dp"/>
+
+    <Button
+        android:id="@+id/btnExit"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="Exit"
+       android:layout_marginTop="600dp"
+       android:layout_marginLeft="250dp"
+        android:textSize="25dp"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="700dp"
+        android:layout_centerHorizontal="true"
+        android:text="Thank You! Visit Again!!"
+        android:textSize="25dp"/>
+
+</RelativeLayout>
